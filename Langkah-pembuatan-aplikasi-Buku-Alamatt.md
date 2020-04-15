@@ -33,4 +33,13 @@
 ![image](https://user-images.githubusercontent.com/62318150/79073735-59575380-7d12-11ea-88fe-ce1729b93f80.png)
 16.	jalankan perintah ng build --base-href ./ dan pindahkan folder dist ke xampp/htdocs, ubah nama folder dist menjadi buku-alamatt agar bisa dijalan dibrowser
 ![image](https://user-images.githubusercontent.com/62318150/79073744-5f4d3480-7d12-11ea-8e2f-2cf25197f16f.png)
+17.berikut adalah hasil pembuatan aplikasi buku alamat saya ,
+1.	Tambah alamat
+![image](https://user-images.githubusercontent.com/62318150/79361570-a97f2180-7f6f-11ea-8b8c-bc0d92be9fcd.png)
+2.	Detail alamat
+![image](https://user-images.githubusercontent.com/62318150/79361585-b1d75c80-7f6f-11ea-9f5d-9e3d85e3cbe2.png)
+3.	Edit alamat
+![image](https://user-images.githubusercontent.com/62318150/79361604-b7cd3d80-7f6f-11ea-97cc-51b8ce27bc2d.png)
+4.	Hapus alamat
+![image](https://user-images.githubusercontent.com/62318150/79361716-e3e8be80-7f6f-11ea-95df-f070d1fb56f6.png)
 
