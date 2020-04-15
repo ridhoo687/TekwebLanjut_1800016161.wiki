@@ -1,3 +1,9 @@
+1800016161 Arridho Ramadhan Firdaus
+Prak Tekweb Lanjut D
+Kelas teori B
+Langkah pembuatan aplikasi Buku-Alamat
+
+
 1.	buat folder Buku-Alamat dengan angular menggunakan perintah ng new buku-alamat
 2.	setelah itu kita pasangkan template nya dengan perintah ng add @angular/material
 ![image](https://user-images.githubusercontent.com/62318150/79073605-b56da800-7d11-11ea-8713-03d689ba8641.png)
